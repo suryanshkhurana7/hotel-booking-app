@@ -1,0 +1,22 @@
+.star-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: var(--charcoal-soft);
+}
+
+.star-rating__stars {
+  letter-spacing: 1px;
+  color: var(--sand-deep);
+  font-size: 0.95rem;
+}
+
+.star-rating__stars .is-filled {
+  color: var(--marigold-dark);
+}
+
+.star-rating__value {
+  font-weight: 600;
+  color: var(--charcoal);
+}

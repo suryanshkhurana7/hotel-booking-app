@@ -1,0 +1,102 @@
+.filters {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 12px rgba(27, 42, 74, 0.06);
+}
+
+.filters__inner {
+  padding: 18px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.filters__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: end;
+}
+
+.filters__search {
+  flex: 2 1 260px;
+  display: flex;
+}
+
+.filters__search input {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--line);
+  font-size: 0.95rem;
+  background: var(--sand);
+}
+
+.filters__field {
+  flex: 1 1 160px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--charcoal-soft);
+}
+
+.filters__field--number {
+  flex: 1 1 130px;
+}
+
+.filters__field input,
+.filters__field select {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--line);
+  font-size: 0.9rem;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--charcoal);
+  background: var(--sand);
+}
+
+.filters__search input:focus,
+.filters__field input:focus,
+.filters__field select:focus {
+  border-color: var(--marigold-dark);
+  outline: none;
+  background: var(--paper);
+}
+
+.filters__reset {
+  border: none;
+  background: none;
+  color: var(--coral);
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 10px 4px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 640px) {
+  .filters__inner {
+    padding: 14px 16px;
+  }
+}

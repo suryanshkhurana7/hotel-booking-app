@@ -1,0 +1,122 @@
+.hotel-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--paper);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  height: 100%;
+}
+
+.hotel-card:hover,
+.hotel-card:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.hotel-card__photo-wrap {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--sand-deep);
+}
+
+.hotel-card__photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hotel-card__badge {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+.hotel-card__badge small {
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.7);
+  margin-left: 2px;
+}
+
+/* --- boarding-pass stub --- */
+.hotel-card__stub {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  background: var(--paper);
+}
+
+.hotel-card__body {
+  padding: 16px 16px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.hotel-card__location {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--coral);
+}
+
+.hotel-card__name {
+  font-size: 1.15rem;
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+.hotel-card__perforation {
+  border-top: 2px dashed var(--sand-deep);
+  margin: 0 16px;
+}
+
+.hotel-card__stub-end {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px 14px;
+}
+
+.hotel-card__stub-label {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--charcoal-soft);
+}
+
+.hotel-card__stub-code {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.04em;
+}
+
+.hotel-card__stub-notch {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background: var(--sand);
+  border-radius: 50%;
+  top: -9px;
+  z-index: 2;
+}
+
+.hotel-card__stub-notch--left {
+  left: -9px;
+}
+
+.hotel-card__stub-notch--right {
+  right: -9px;
+}
